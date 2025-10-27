@@ -1,0 +1,48 @@
+.h1 {
+    background-color: yellow;
+    color: red;
+}
+
+img {
+    width: 300px;
+}
+
+.h2 {
+    background-color: rgb(183, 255, 0);
+    color: black;
+    text-align: center;
+}
+
+.t1 {
+    color: blue;
+}
+
+.t2 {
+    background-color: aqua;
+}
+
+.t3 {
+    background-color: bisque;
+}
+
+h3 {
+    color: blue;
+    text-align: center;
+}
+
+.d1 {
+    color: black;
+}
+
+.d2 {
+    color: black;
+}
+
+.d3 {
+    color: black;
+}
+
+h4 {
+    color: black;
+    text-align: left;
+}
